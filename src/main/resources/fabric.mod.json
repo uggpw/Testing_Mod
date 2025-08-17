@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "testingmod",
+	"version": "${version}",
+	"name": "Testing Mod",
+	"description": "Ich weiß nicht, was ich tue, aber das wird sicherlich schon!",
+	"authors": [
+		"Kavin"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/testingmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.kavin.testingmod.TestingMod"
+		],
+		"fabric-datagen": [
+			"net.kavin.testingmod.TestingModDataGenerator"
+		],
+		"client": [
+			"net.kavin.testingmod.TestingModClient"
+		]
+	},
+	"mixins": [
+		"testingmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
